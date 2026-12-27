@@ -1,12 +1,5 @@
 # MuMA-ToM Rust Implementation
 
-<!-- product-intro-video -->
-<a href="https://github.com/awdemos/muma-tom-rust/releases/download/intro-video/awdemos-muma-tom-rust-intro.mp4"><img src="https://github.com/awdemos/muma-tom-rust/releases/download/intro-video/awdemos-muma-tom-rust-preview.gif" alt="MuMA-ToM Rust intro video preview (click for full video with sound)" width="100%"></a>
-
-<p align="center"><a href="https://github.com/awdemos/muma-tom-rust/releases/download/intro-video/awdemos-muma-tom-rust-intro.mp4">Watch or download the intro video with sound (MP4)</a> | <a href="https://github.com/awdemos/muma-tom-rust/releases/download/intro-video/awdemos-muma-tom-rust-poster.jpg">Poster image</a></p>
-<!-- /product-intro-video -->
-
-
 A Rust implementation of the MuMA-ToM benchmark and the LIMP model, which use video and language to infer what multiple agents in a scene believe and intend. The crate builds both a library (`src/lib.rs`) and a command-line binary (`src/main.rs`).
 
 ## What it does
