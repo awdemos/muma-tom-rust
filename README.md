@@ -1,5 +1,7 @@
 # MuMA-ToM Rust Implementation
 
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/awdemos)
+
 A Rust implementation of the MuMA-ToM benchmark and the LIMP model, which use video and language to infer what multiple agents in a scene believe and intend. The crate builds both a library (`src/lib.rs`) and a command-line binary (`src/main.rs`).
 
 ## What it does
